@@ -1,0 +1,25 @@
+{
+  "save_version": "0.5",
+  "locations": {
+    "loc_0001": {
+      "id": "loc_0001",
+      "name": "Unknown forest edge",
+      "known_to_player": true,
+      "description": "A quiet, unfamiliar forest edge with distant signs of habitation.",
+      "region": "unknown",
+      "first_seen_turn": 0,
+      "last_seen_turn": 0,
+      "connected_locations": [],
+      "known_npcs_present": [],
+      "known_factions_present": [],
+      "tags": [
+        "forest",
+        "wilderness"
+      ],
+      "aliases": [
+        "forest edge"
+      ],
+      "notes": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI Text RPG MVP 0.5</title><link rel="stylesheet" href="/static/styles.css"></head><body>
+<header><h1>AI Text RPG</h1><div id="status">Loading...</div></header>
+<main class="layout"><section class="story"><div class="toolbar"><button id="refreshBtn">Refresh</button><button data-cmd="/validate-last">Validate Last</button><button data-cmd="/schema">Schema</button><button data-cmd="/summary">Summary</button><button data-cmd="/memory">Memory</button><button data-cmd="/audit">Audit</button><button id="resetBtn" class="danger">Reset</button></div><div id="storyLog" class="storyLog"></div></section>
+<aside class="side"><nav id="tabs"></nav><pre id="panel" class="panel"></pre></aside></main>
+<footer><textarea id="actionInput" placeholder="Enter character action... Ctrl+Enter to send"></textarea><button id="sendBtn">Send</button></footer>
+<script src="/static/app.js"></script></body></html>
